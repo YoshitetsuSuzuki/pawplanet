@@ -34,7 +34,7 @@
     }
   },
   "android": {
-    "latestBuild": 45,
+    "latestBuild": 46,
     "minBuild": 41,
     "message": "新しいバージョンが出ました！たまごガチャに「きらきらたまご」が登場しました。開けると必ず色違いのペットが出てきます。ぜひ最新版へアップデートしてください！",
     "url": "https://play.google.com/store/apps/details?id=com.pawplanet.app",
