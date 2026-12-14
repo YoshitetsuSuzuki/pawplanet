@@ -75,6 +75,9 @@
     },
     "pity_top_premium": 6,
     "rare_top_soft": 30,
-    "pity_4plus_v2": 20
+    "pity_4plus_v2": 20,
+    "shiny_egg": {
+      "daily_cap": 50
+    }
   }
 }
