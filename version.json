@@ -79,5 +79,10 @@
     "shiny_egg": {
       "daily_cap": 50
     }
+  },
+  "starter_pack": {
+    "enabled": true,
+    "shop_from_day": 1,
+    "home_card_from_day": 7
   }
 }
