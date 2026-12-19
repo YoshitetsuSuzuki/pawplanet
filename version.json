@@ -82,7 +82,7 @@
   },
   "starter_pack": {
     "enabled": true,
-    "shop_from_day": 1,
+    "shop_from_day": 3,
     "home_card_from_day": 7
   }
 }
